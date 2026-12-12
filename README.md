@@ -142,7 +142,7 @@ The repository contains the following project assets:
 - `finance_transactions.csv` – Transaction dataset.
 - `customers.csv` – Customer dataset.
 - `Finance_Analytics_Dashboard.pbix` – Power BI dashboard file.
-- `screenshots/` – Dashboard screenshots.
+- `screenshots/` – https://github.com/adityakakade897/FinanceAnalysis-Dashboard/blob/main/Dashboard.png
 - `README.md` – Project documentation.
 
 *Adjust the file names and folder structure to match the actual files uploaded to the repository.*
