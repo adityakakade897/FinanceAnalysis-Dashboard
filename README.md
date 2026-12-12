@@ -1,4 +1,3 @@
-# FinanceAnalysis-Dashboard
 # Finance Analytics Dashboard | Power BI
 
 An interactive financial analytics dashboard built using **Microsoft Power BI, Power Query, and DAX** to analyze financial transactions, monitor key performance indicators (KPIs), and identify transaction trends and customer patterns.
@@ -142,7 +141,7 @@ The repository contains the following project assets:
 - `finance_transactions.csv` – Transaction dataset.
 - `customers.csv` – Customer dataset.
 - `Finance_Analytics_Dashboard.pbix` – Power BI dashboard file.
-- `screenshots/` – https://github.com/adityakakade897/FinanceAnalysis-Dashboard/blob/main/Dashboard.png
+- `screenshots/` – Dashboard screenshots.
 - `README.md` – Project documentation.
 
 *Adjust the file names and folder structure to match the actual files uploaded to the repository.*
