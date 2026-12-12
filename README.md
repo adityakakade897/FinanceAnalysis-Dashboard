@@ -1,29 +1,32 @@
-# Finance Analytics Dashboard | Power BI
+# 💰 Finance Analytics Dashboard | Power BI
 
-An interactive financial analytics dashboard built using **Microsoft Power BI, Power Query, and DAX** to analyze financial transactions, monitor key performance indicators (KPIs), and identify transaction trends and customer patterns.
+An interactive financial analytics dashboard built using Microsoft Power BI to explore 50,000 financial transactions worth INR 455.53 million. The dashboard provides insights into transaction trends, customer segments, transaction categories, payment statuses, and financial performance through interactive visualizations.
 
-## 📌 Project Overview
+## 1. 📌 Project Overview
 
-This project focuses on analyzing financial transaction data to understand transaction activity, customer behaviour, payment patterns, and financial trends over time.
+The Finance Analytics Dashboard is an interactive Power BI report designed to analyze financial transaction data and provide a consolidated view of transaction activity and customer patterns.
 
-Using Power Query for data cleaning and transformation and Power BI for visualization, I developed an interactive dashboard that provides an overview of financial performance and allows users to explore transaction-level details through dynamic filters.
+The dashboard helps users explore financial performance through key performance indicators (KPIs), transaction trends, customer segmentation, and transaction status analysis.
 
-### Project Objectives
+It focuses on answering important questions such as:
 
-- Analyze financial transaction trends over time.
-- Monitor key financial performance indicators.
-- Understand transaction patterns across categories and customer segments.
-- Examine transaction success, failure, and pending statuses.
-- Enable interactive filtering and detailed transaction analysis.
+- How does transaction activity change over time?
+- Which transaction categories contribute the most to total transaction value?
+- Which customer segments contribute the highest transaction value?
+- What proportion of transactions are successful, failed, or pending?
+- How do financial transaction patterns vary across different categories and customer groups?
 
-## 🛠️ Tools & Technologies
+## 2. 🛠️ Tech Stack
 
-- **Power BI:** Dashboard development and data visualization.
-- **Power Query:** Data cleaning, transformation, and preparation.
-- **DAX:** Measures, calculated columns, and analytical calculations.
-- **Data Modeling:** Establishing relationships between transaction and customer data.
+The dashboard was developed using the following tools and technologies:
 
-## 📂 Dataset Description
+- 📊 **Power BI Desktop** – Main platform used for dashboard development and data visualization.
+- 📂 **Power Query** – Used for data cleaning, transformation, and preparation.
+- 🧠 **DAX (Data Analysis Expressions)** – Used to create measures, calculated columns, KPIs, and analytical calculations.
+- 🔗 **Data Modeling** – Established relationships between transaction and customer datasets to support integrated analysis.
+- 📁 **File Formats** – CSV for source datasets, PBIX for the Power BI dashboard, and PNG for dashboard previews.
+
+## 3. 📂 Data Source
 
 The project uses two CSV datasets:
 
@@ -32,145 +35,155 @@ The project uses two CSV datasets:
 | finance_transactions.csv | 50,069 | 15 |
 | customers.csv | 5,000 | 11 |
 
-**Data coverage:** January 2023 – April 2026.
+**Data Coverage:** January 2023 – April 2026
 
-The transaction dataset contains financial transaction details, while the customer dataset provides customer-related information for segmentation and analysis.
+The transaction dataset contains financial transaction information, while the customer dataset provides customer-related attributes for segmentation and analysis.
 
 After data cleaning and transformation, the transaction dataset contained **50,000 records and 50,000 unique transaction IDs**.
 
-## 🧹 Data Cleaning & Transformation
+### Data Preparation & Cleaning
 
 Data preparation was performed using Power Query.
 
-Key steps included:
+Key transformation steps included:
 
 - Removed duplicate records using `transaction_id`.
-- Converted date fields into appropriate date formats.
-- Handled missing transaction fee values by replacing nulls with zero.
+- Converted date columns into appropriate date formats.
+- Replaced missing transaction fee values with zero.
 - Standardized transaction amount and tax values using absolute values.
-- Converted currency values to uppercase.
+- Converted currency values into uppercase.
 - Trimmed unnecessary spaces from text fields.
 - Standardized inconsistent transaction channel entries, including `M@bile App`.
 - Merged customer name fields for cleaner customer information.
 
-These transformations improved data consistency and prepared the datasets for analysis.
+These steps improved data consistency and prepared the datasets for analysis and visualization.
 
-## 📊 Dashboard Structure
+## 4. ✨ Dashboard Features & Highlights
 
-The dashboard contains two report pages.
+### 🔍 Business Problem
 
-### 1. Overview Analysis
+Financial transaction datasets often contain large volumes of records, making it difficult to monitor transaction activity, understand customer contribution, identify category-level patterns, and track changes over time.
 
-Provides a high-level view of financial transaction activity.
+Without a consolidated analytical view, users may struggle to answer questions such as:
 
-**Key Performance Indicators:**
+- Which transaction categories account for the largest share of transaction value?
+- Which customer segments contribute the most?
+- What percentage of transactions fail or remain pending?
+- How does transaction value change year over year?
+- Which financial KPIs require closer monitoring?
+
+### 🎯 Goal of the Dashboard
+
+To develop an interactive financial analytics dashboard that:
+
+- Provides a consolidated overview of financial transaction activity.
+- Tracks important financial KPIs.
+- Identifies transaction trends across different periods.
+- Analyzes customer segment and category-level contributions.
+- Monitors successful, failed, and pending transactions.
+- Enables users to explore transaction data through interactive filters.
+
+### 📊 Walkthrough of Key Visuals
+
+The dashboard consists of two report pages:
+
+**1. Overview Analysis**
+
+Provides a consolidated view of financial transaction performance.
+
+**Key Performance Indicators (KPIs):**
+
 - Total Transaction Amount
 - Total Transactions
 - Average Transaction Value
 - Total Fees
 - Total Tax
 
-**Analysis includes:**
-- Transaction trends over time.
-- Year-over-year (YoY) analysis.
-- Transaction distribution by category.
-- Customer segment analysis.
-- Transaction status analysis.
-- Interactive filtering using Year, Dynamic Metric, Occupation, and Category slicers.
+**Key Visualizations & Features:**
 
-### 2. Transactions
+- **Transaction Trends:** Analyze transaction activity over time.
+- **Year-over-Year Analysis:** Compare transaction performance across years.
+- **Transaction Category Analysis:** Understand the contribution of different transaction categories.
+- **Customer Segment Analysis:** Compare transaction value across customer segments.
+- **Transaction Status Analysis:** Examine successful, failed, and pending transactions.
+- **Interactive Slicers:** Filter the dashboard by Year, Dynamic Metric, Occupation, and Category.
 
-Provides a detailed view of individual transaction records.
+**2. Transactions**
 
-**Features:**
-- Transaction-level data table.
-- Detailed transaction information.
+Provides a detailed view of individual financial transaction records.
+
+Key features include:
+
+- Detailed transaction-level data table.
 - Interactive filtering and drill-down analysis.
-- Exploration of transaction patterns and records.
+- Exploration of individual transaction records.
+- Detailed examination of transaction patterns.
 
-## 📈 Key Findings & Insights
+### 📈 Key Business Insights
 
-The analysis of 50,000 cleaned financial transactions revealed the following:
+The analysis of 50,000 cleaned financial transactions revealed the following insights:
 
-| Metric | Result |
-|---|---:|
-| Total Transaction Value | INR 455.53 Million |
-| Total Transactions | 50,000 |
-| Average Transaction Value | INR 9,110.68 |
-| Total Transaction Fees | INR 725,893.72 |
-| Total Transaction Tax | INR 130,736.35 |
+**1. Overall Financial Performance**
 
-### Important Business Insights
+- Total Transaction Value: INR 455.53 Million
+- Total Transactions: 50,000
+- Average Transaction Value: INR 9,110.68
+- Total Transaction Fees: INR 725,893.72
+- Total Transaction Tax: INR 130,736.35
 
-**1. Transaction Category Concentration**
+**2. Transaction Category Analysis**
 
-Loan EMI and Transfers together accounted for **55.22% of total transaction value**, indicating that these categories represented a substantial share of transaction activity.
+Loan EMI and Transfers together accounted for **55.22% of total transaction value**, indicating that these categories represented a substantial share of overall transaction activity.
 
-**2. Customer Segment Contribution**
+**3. Customer Segment Analysis**
 
 Retail customers contributed **54.46% of total transaction value**, making them the largest customer segment by transaction value.
 
-**3. Transaction Status Analysis**
+**4. Transaction Status Analysis**
 
-- Successful transactions: 42,869 (85.74%)
-- Failed transactions: 5,096 (10.19%)
-- Pending transactions: 2,035 (4.07%)
+- Successful Transactions: 42,869 (85.74%)
+- Failed Transactions: 5,096 (10.19%)
+- Pending Transactions: 2,035 (4.07%)
 
 Successful transactions represented the majority of transaction volume.
 
-**4. Year-over-Year Analysis**
+**5. Year-over-Year Analysis**
 
 Transaction value increased by approximately **1.41% in 2025 compared with 2024**.
 
-The 2026 dataset covers only January through April, so it is a partial-year period and should not be directly compared with full-year figures.
+The 2026 dataset covers January through April only, so it represents a partial year and should not be directly compared with full-year figures.
 
-## 💡 Business Value
+### 💡 Business Impact & Potential Applications
 
-The dashboard provides a consolidated view of transaction activity and customer segments, helping users:
+The dashboard provides a consolidated view of financial transaction activity, helping users:
 
-- Monitor financial transaction KPIs.
-- Identify categories contributing significantly to transaction value.
-- Understand customer segment contribution.
-- Track transaction success and failure patterns.
-- Compare transaction performance across reporting periods.
+- **Financial Monitoring:** Track transaction KPIs, fees, and taxes.
+- **Customer Analysis:** Understand customer segment contributions.
+- **Category Analysis:** Identify transaction categories contributing significantly to total transaction value.
+- **Transaction Monitoring:** Examine successful, failed, and pending transaction patterns.
+- **Performance Tracking:** Compare transaction activity across different reporting periods.
 
-## 📁 Project Files
+These insights can support financial reporting, transaction monitoring, and further business analysis.
 
-The repository contains the following project assets:
+## 5. 📸 Dashboard Preview
 
-- `finance_transactions.csv` – Transaction dataset.
-- `customers.csv` – Customer dataset.
-- `Finance_Analytics_Dashboard.pbix` – Power BI dashboard file.
-- `screenshots/` – Dashboard screenshots.
-- `README.md` – Project documentation.
+### Overview Analysis
 
-*Adjust the file names and folder structure to match the actual files uploaded to the repository.*
+![Finance Analytics Dashboard Preview](Dashboard.png)
 
-## 🚀 How to Explore the Project
-
-1. Clone or download this repository.
-2. Install Microsoft Power BI Desktop.
-3. Open the `.pbix` dashboard file.
-4. If prompted, update the CSV file paths to their local locations.
-5. Refresh the data if required.
-6. Explore the Overview Analysis and Transactions pages using the available slicers and filters.
-
-## 📌 Limitations
-
-- The analysis is based on the provided transaction and customer datasets.
-- The dataset covers January 2023 through April 2026; 2026 represents a partial year.
-- The dashboard presents descriptive analysis and does not establish causal relationships.
-- Transaction value represents the value of transactions analyzed, not business revenue or profit.
-
-## 👨‍💻 Author
+## 6. 👨‍💻 Author
 
 **Aditya Kakade**
 
-Computer Engineering Student | Aspiring Data Analyst
+Aspiring Data Analyst | Computer Engineering Student
 
 - LinkedIn: [linkedin.com/in/aditya-kakade-09015532b](https://www.linkedin.com/in/aditya-kakade-09015532b)
 - GitHub: [github.com/adityakakade897](https://github.com/adityakakade897)
 
 ---
 
-*This project was developed as an independent data analytics project to demonstrate practical skills in data preparation, Power BI dashboard development, DAX, and financial data analysis.*
+**Project Type:** Independent Data Analytics Project
+
+**Tools:** Power BI | Power Query | DAX
+
+*This project demonstrates practical skills in data preparation, data modeling, financial analysis, KPI development, and interactive dashboard creation.*
